@@ -222,7 +222,8 @@ reverse(s.begin(), s.end());
 
 排序字符串：
 ``` cpp
-sort(s.begin(), s.end());
+sort(s.begin(), s.end()); // 从小到大
+sort(nums.begin(), nums.end(), greater<int>()); // 从大到小
 ```
 
 字符串转数字：
