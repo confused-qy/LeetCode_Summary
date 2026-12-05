@@ -312,6 +312,13 @@ sort(v.begin(), v.end()); // 升序
 sort(v.begin(), v.end(), greater<int>()); // 降序
 ```
 
+自定义排序：
+``` cpp
+sort(nums.begin(), nums.end(), [](const auto& a, const auto& b) {
+    return a[0] < b[0];
+});
+```
+
 反转：
 ``` cpp
 reverse(v.begin(), v.end());
@@ -324,6 +331,17 @@ if(it != v.end()) {
 	// 说明找到了
 	int position = it - v.begin();
 }
+```
+
+求和：
+``` cpp
+sum = accumulate(nums.begin(), nums.end(), 0);
+```
+
+找最大/小元素：
+``` cpp
+int maxVal = *max_element(nums.begin(), nums.end());
+int minVal = *min_element(nums.begin(), nums.end());
 ```
 
 # 常用常数
